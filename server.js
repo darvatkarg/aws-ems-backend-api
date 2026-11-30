@@ -20,8 +20,8 @@ const port = process.env.PORT || 3000;
 const allowedOrigins = [
   // 'https://ems.spikedace.com',
   // 'http://ems.spikedace.com',
-  'http://localhost:5173'
-  'https://main.d32seeoylgv4q5.amplifyapp.com/'
+  'http://localhost:5173',
+  'https://main.d32seeoylgv4q5.amplifyapp.com' // Actual AWS Amplify URL - By Dhananjay
 ];
 
 app.use(cors({
