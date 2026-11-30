@@ -18,9 +18,10 @@ const port = process.env.PORT || 3000;
 
 // app.use(cors());
 const allowedOrigins = [
-  'https://ems.spikedace.com',
-  'http://ems.spikedace.com',
+  // 'https://ems.spikedace.com',
+  // 'http://ems.spikedace.com',
   'http://localhost:5173'
+  'https://main.d32seeoylgv4q5.amplifyapp.com/'
 ];
 
 app.use(cors({
